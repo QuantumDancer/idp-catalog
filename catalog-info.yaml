@@ -15,3 +15,12 @@ metadata:
   description: This is a test system to test backstage scaffolding
 spec:
   owner: group:default/team-a
+---
+apiVersion: backstage.io/v1alpha1
+kind: System
+metadata:
+  name: demo
+  title: Demo
+  description: This system is used to demo the self-service capabilites of the IDP
+spec:
+  owner: group:default/team-a
