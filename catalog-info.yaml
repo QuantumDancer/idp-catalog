@@ -24,3 +24,12 @@ metadata:
   description: This system is used to demo the self-service capabilites of the IDP
 spec:
   owner: group:default/team-a
+---
+apiVersion: backstage.io/v1alpha1
+kind: System
+metadata:
+  name: e2e-backstage-test
+  title: E2E Backstage Test
+  description: Test all three components together
+spec:
+  owner: group:default/team-a
