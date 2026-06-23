@@ -33,3 +33,12 @@ metadata:
   description: Test all three components together
 spec:
   owner: group:default/team-a
+---
+apiVersion: backstage.io/v1alpha1
+kind: System
+metadata:
+  name: asdf
+  title: ASDF
+  description: ASDF
+spec:
+  owner: group:default/team-b
