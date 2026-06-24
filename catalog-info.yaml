@@ -42,3 +42,12 @@ metadata:
   description: ASDF
 spec:
   owner: group:default/team-b
+---
+apiVersion: backstage.io/v1alpha1
+kind: System
+metadata:
+  name: demo-shop
+  title: Demo Shop
+  description: This is a demo shop system
+spec:
+  owner: group:default/team-b
